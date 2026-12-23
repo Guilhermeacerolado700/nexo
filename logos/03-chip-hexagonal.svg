@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260" role="img" aria-label="Nexo - logo 03: Chip hexagonal">
+  <title>NEXO · 03 Chip hexagonal</title>
+
+  <!-- Símbolo: hexágono de chip com N interno -->
+  <path d="M235 66 L180 98 L180 162 L235 194 L290 162 L290 98 Z" fill="none" stroke="#0F1418" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M215 158 V102 L255 158 V102" fill="none" stroke="#0E4F5C" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter"/>
+
+  <!-- Wordmark NEXO -->
+  <g fill="none" stroke="#0F1418" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M350 166 V94 L402 166 V94"/>
+    <path d="M420 94 H466 M420 94 V166 M420 130 H456 M420 166 H466"/>
+    <path d="M484 94 L536 166 M536 94 L484 166"/>
+    <ellipse cx="580" cy="130" rx="26" ry="36"/>
+  </g>
+</svg>

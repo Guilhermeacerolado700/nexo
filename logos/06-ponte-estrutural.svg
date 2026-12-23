@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260" role="img" aria-label="Nexo - logo 06: Ponte estrutural">
+  <title>NEXO · 06 Ponte estrutural</title>
+
+  <!-- Símbolo: N como ponte - pilares, viga e bases -->
+  <g fill="none" stroke="#0F1418" stroke-linecap="square">
+    <path d="M205 60 V190" stroke-width="12"/>
+    <path d="M265 60 V190" stroke-width="12"/>
+    <path d="M205 60 L265 190" stroke-width="6"/>
+  </g>
+  <circle cx="205" cy="190" r="8" fill="#0E4F5C"/>
+  <circle cx="265" cy="190" r="8" fill="#0E4F5C"/>
+
+  <!-- Wordmark NEXO -->
+  <g fill="none" stroke="#0F1418" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M350 166 V94 L402 166 V94"/>
+    <path d="M420 94 H466 M420 94 V166 M420 130 H456 M420 166 H466"/>
+    <path d="M484 94 L536 166 M536 94 L484 166"/>
+    <ellipse cx="580" cy="130" rx="26" ry="36"/>
+  </g>
+</svg>

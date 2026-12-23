@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260" role="img" aria-label="Nexo - logo 05: N em fita contínua">
+  <title>NEXO · 05 N em fita contínua</title>
+  <defs>
+    <mask id="slot05">
+      <rect width="800" height="260" fill="#fff"/>
+      <path d="M205 190 V70 L265 190 V70" fill="none" stroke="#000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+
+  <!-- Símbolo: N vazado, como uma fita dobrada -->
+  <path d="M205 190 V70 L265 190 V70" fill="none" stroke="#0F1418" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" mask="url(#slot05)"/>
+
+  <!-- Wordmark NEXO -->
+  <g fill="none" stroke="#0F1418" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M350 166 V94 L402 166 V94"/>
+    <path d="M420 94 H466 M420 94 V166 M420 130 H456 M420 166 H466"/>
+    <path d="M484 94 L536 166 M536 94 L484 166"/>
+    <ellipse cx="580" cy="130" rx="26" ry="36"/>
+  </g>
+</svg>

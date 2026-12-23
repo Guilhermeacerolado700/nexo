@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260" role="img" aria-label="Nexo - logo 04: Wordmark NE-X-O com nó no X">
+  <title>NEXO · 04 Wordmark NE✕O</title>
+
+  <!-- Wordmark puro: o X vira um nó -->
+  <g fill="none" stroke="#0F1418" stroke-width="14" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M189 190 V70 L276 190 V70"/>
+    <path d="M304 70 H381 M304 70 V190 M304 130 H365 M304 190 H381"/>
+    <path d="M409 70 L496 190 M496 70 L409 190"/>
+    <ellipse cx="567.5" cy="130" rx="43.5" ry="60"/>
+  </g>
+  <circle cx="452.5" cy="130" r="12" fill="#0E4F5C"/>
+</svg>

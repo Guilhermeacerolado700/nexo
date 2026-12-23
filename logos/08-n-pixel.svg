@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260" role="img" aria-label="Nexo - logo 08: N em pixel">
+  <title>NEXO · 08 N em pixel</title>
+
+  <!-- Símbolo: N em blocos de pixel -->
+  <g fill="#0F1418">
+    <rect x="188" y="83" width="20" height="20"/>
+    <rect x="188" y="108" width="20" height="20"/>
+    <rect x="188" y="133" width="20" height="20"/>
+    <rect x="188" y="158" width="20" height="20"/>
+    <rect x="263" y="83" width="20" height="20"/>
+    <rect x="263" y="108" width="20" height="20"/>
+    <rect x="263" y="133" width="20" height="20"/>
+    <rect x="263" y="158" width="20" height="20"/>
+    <rect x="213" y="108" width="20" height="20"/>
+  </g>
+  <rect x="238" y="133" width="20" height="20" fill="#0E4F5C"/>
+
+  <!-- Wordmark NEXO -->
+  <g fill="none" stroke="#0F1418" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M350 166 V94 L402 166 V94"/>
+    <path d="M420 94 H466 M420 94 V166 M420 130 H456 M420 166 H466"/>
+    <path d="M484 94 L536 166 M536 94 L484 166"/>
+    <ellipse cx="580" cy="130" rx="26" ry="36"/>
+  </g>
+</svg>
